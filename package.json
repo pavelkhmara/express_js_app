@@ -14,11 +14,17 @@
     "author": "Pavel Khmara",
     "license": "ISC",
     "devDependencies": {
+        "@eslint/css": "^0.11.1",
+        "@eslint/js": "^9.36.0",
+        "@eslint/json": "^0.13.2",
+        "@eslint/markdown": "^7.3.0",
         "eslint": "^9.36.0",
         "eslint-config-prettier": "^10.1.8",
         "eslint-plugin-prettier": "^5.5.4",
+        "globals": "^16.4.0",
         "nodemon": "^3.1.10",
-        "prettier": "^3.6.2"
+        "prettier": "^3.6.2",
+        "typescript-eslint": "^8.44.1"
     },
     "dependencies": {
         "body-parser": "^2.2.0",
